@@ -1,0 +1,15 @@
+{
+ "projet": "Agenda de salon",
+ "offre": "Un agenda en ligne pour salons de coiffure : prise de rendez-vous 24 h/24 et rappel SMS automatique. 19 € HT par mois, sans engagement, essai gratuit 14 jours.",
+ "segments": [
+  {"nom": "Salon indépendant", "part": 3, "revenu": [1800, 3500], "persona": "Gérante de salon"},
+  {"nom": "Barbier", "part": 1, "revenu": [1500, 3000], "persona": "Barbier de quartier"}
+ ],
+ "comportements": [
+  {"nom": "fidèle à son carnet papier", "part": 2, "comment": "change d'outil seulement si on lui montre le gain"},
+  {"nom": "chasseur de promos", "part": 1, "comment": "attend une remise avant de s'abonner"},
+  {"nom": "lit tous les avis", "part": 1, "comment": "vérifie les avis avant d'essayer"}
+ ],
+ "objections": ["trop cher pour un petit salon", "pas le temps de l'installer", "mes clientes appellent déjà", "peur de perdre mes rendez-vous"],
+ "habitudes": ["répond au téléphone entre deux clientes", "publie ses réalisations sur Instagram"]
+}
